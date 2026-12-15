@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin_dashboard
 Disallow: /portfolio_admin
 Disallow: /api/
-Sitemap: https://studiodd.co.kr/sitemap.xml
+Sitemap: https://www.studiodd.co.kr/sitemap.xml

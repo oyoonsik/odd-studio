@@ -3,24 +3,8 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "odd-studio.vercel.app"
-        }
-      ],
-      "destination": "https://studiodd.co.kr/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.studiodd.co.kr"
-        }
-      ],
-      "destination": "https://studiodd.co.kr/:path*",
+      "has": [{ "type": "host", "value": "odd-studio.vercel.app" }],
+      "destination": "https://www.studiodd.co.kr/:path*",
       "permanent": true
     }
   ]
