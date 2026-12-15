@@ -4,13 +4,13 @@ document.addEventListener("DOMContentLoaded", function () {
   const headerHTML = `
     <header class="global-header">
       <nav class="nav-container">
-        <a href="index.html" class="nav-logo">STUDIO <span>O.D.D</span></a>
+        <a href="/" class="nav-logo">STUDIO <span>O.D.D</span></a>
         <ul class="nav-links">
-          <li><a href="index.html" id="nav-home">HOME</a></li>
-          <li><a href="portfolio_showcase.html" id="nav-portfolio">포트폴리오</a></li>
-          <li><a href="price_service.html" id="nav-price">디자인 서비스 이용안내</a></li>
-          <li><a href="website_showcase.html" id="nav-website">홈페이지 서비스 이용안내</a></li>
-          <li><a href="designer_lineup.html" id="nav-designer">전문가 라인업</a></li>
+          <li><a href="/" id="nav-home">HOME</a></li>
+          <li><a href="/portfolio_showcase" id="nav-portfolio">포트폴리오</a></li>
+          <li><a href="/price_service" id="nav-price">디자인 서비스 이용안내</a></li>
+          <li><a href="/website_showcase" id="nav-website">홈페이지 서비스 이용안내</a></li>
+          <li><a href="/designer_lineup" id="nav-designer">전문가 라인업</a></li>
         </ul>
         <a href="#" class="nav-cta header-trigger-btn">상담 문의하기</a>
         <button class="nav-hamburger" id="nav-hamburger" aria-label="메뉴 열기">
@@ -24,11 +24,11 @@ document.addEventListener("DOMContentLoaded", function () {
     <!-- 모바일 드로어 -->
     <div class="nav-drawer" id="nav-drawer">
       <ul>
-        <li><a href="index.html" id="drawer-home">HOME</a></li>
-        <li><a href="portfolio_showcase.html" id="drawer-portfolio">포트폴리오</a></li>
-        <li><a href="price_service.html" id="drawer-price">디자인 서비스 이용안내</a></li>
-        <li><a href="website_showcase.html" id="drawer-website">홈페이지 서비스 이용안내</a></li>
-        <li><a href="designer_lineup.html" id="drawer-designer">전문가 라인업</a></li>
+        <li><a href="/" id="drawer-home">HOME</a></li>
+        <li><a href="/portfolio_showcase" id="drawer-portfolio">포트폴리오</a></li>
+        <li><a href="/price_service" id="drawer-price">디자인 서비스 이용안내</a></li>
+        <li><a href="/website_showcase" id="drawer-website">홈페이지 서비스 이용안내</a></li>
+        <li><a href="/designer_lineup" id="drawer-designer">전문가 라인업</a></li>
       </ul>
       <a href="#" class="nav-drawer-cta header-trigger-btn">상담 문의하기</a>
       <div class="nav-drawer-bottom">STUDIO O.D.D © 2026</div>
@@ -40,7 +40,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // 3. URL 판단 후 현재 메뉴 활성화
   const path = window.location.pathname;
-  const page = path.split("/").pop() || "index.html";
+  let page = path.split("/").pop() || "index.html";
+  if (!page.includes(".")) page += ".html";
 
   const pageMap = {
     "index.html": ["nav-home", "drawer-home"],

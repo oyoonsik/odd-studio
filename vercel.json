@@ -2,8 +2,24 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "odd-studio.vercel.app"
+        }
+      ],
+      "destination": "https://www.studiodd.co.kr/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "odd-studio.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "odd-studio.vercel.app"
+        }
+      ],
       "destination": "https://www.studiodd.co.kr/:path*",
       "permanent": true
     }
