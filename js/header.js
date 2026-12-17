@@ -103,4 +103,10 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }, 150);
+
+  // 5. 메뉴 롤 호버 (PC 메뉴 글자가 위로 올라가며 교체)
+  document.querySelectorAll('.nav-links a').forEach(function (a) {
+    const t = a.textContent;
+    a.innerHTML = '<span class="roll"><span>' + t + '</span><span aria-hidden="true">' + t + '</span></span>';
+  });
 });

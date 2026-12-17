@@ -1660,3 +1660,8 @@ footer nav a:hover{opacity:1}
 .ai-banner-inner:hover .ai-banner-cta i{transform:translateX(5px)}
 @media (max-width:768px){.ai-banner{padding:0 20px}.ai-banner-inner{flex-direction:column;align-items:flex-start;gap:16px;padding:24px 22px}.ai-banner-text small{font-size:14px}.ai-banner-cta{align-self:stretch;justify-content:center}}
 @media (prefers-reduced-motion:reduce){.ai-banner-inner,.ai-banner-cta i{transition:none}.ai-banner-inner:hover{transform:none}}
+
+/* 히어로 첫 장면 글자 등장 */
+.fx-ch{display:inline-block;font-style:normal;animation:fxPop .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*70ms + .2s)}
+@keyframes fxPop{from{opacity:0;transform:translateY(55%) rotate(7deg)}}
+@media (prefers-reduced-motion:reduce){.fx-ch{animation:none}}

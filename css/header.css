@@ -180,3 +180,8 @@
   .nav-hamburger { display: flex; }
   .nav-drawer { display: flex; }
 }
+/* 메뉴 롤 호버 */
+.roll{display:inline-block;overflow:hidden;height:1.4em;line-height:1.4em;vertical-align:bottom}
+.roll span{display:block;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.nav-links a:hover .roll span,.nav-links a:focus-visible .roll span{transform:translateY(-100%)}
+@media (prefers-reduced-motion:reduce){.roll span{transition:none}}
