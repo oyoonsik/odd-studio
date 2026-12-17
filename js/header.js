@@ -10,6 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <li><a href="/portfolio_showcase" id="nav-portfolio">포트폴리오</a></li>
           <li><a href="/price_service" id="nav-price">디자인 서비스 이용안내</a></li>
           <li><a href="/website_showcase" id="nav-website">홈페이지 서비스 이용안내</a></li>
+          <li><a href="/ai" id="nav-ai">AI 빠른 제작</a></li>
           <li><a href="/designer_lineup" id="nav-designer">전문가 라인업</a></li>
         </ul>
         <a href="#" class="nav-cta header-trigger-btn">상담 문의하기</a>
@@ -28,6 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <li><a href="/portfolio_showcase" id="drawer-portfolio">포트폴리오</a></li>
         <li><a href="/price_service" id="drawer-price">디자인 서비스 이용안내</a></li>
         <li><a href="/website_showcase" id="drawer-website">홈페이지 서비스 이용안내</a></li>
+        <li><a href="/ai" id="drawer-ai">AI 빠른 제작</a></li>
         <li><a href="/designer_lineup" id="drawer-designer">전문가 라인업</a></li>
       </ul>
       <a href="#" class="nav-drawer-cta header-trigger-btn">상담 문의하기</a>
